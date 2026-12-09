@@ -48,8 +48,6 @@ The data contains customer account, service, contract, billing, and demographic 
 - **SMOTE:** Creates synthetic minority-class examples. It should be applied only to training data and within a suitable modelling workflow.
 - **Class weighting:** Gives greater importance to errors on the minority class without generating synthetic observations.
 
-Choose either SMOTE or class weighting based on the modelling design. Avoid applying both automatically without a clear reason.
-
 ## Evaluation metrics
 
 - **ROC-AUC:** Measures how well the classifier ranks churn cases above non-churn cases across classification thresholds.
@@ -58,8 +56,6 @@ Choose either SMOTE or class weighting based on the modelling design. Avoid appl
 - **Recall:** Of customers who actually churned, the proportion correctly identified.
 - **F1-score:** The harmonic mean of precision and recall.
 - **Confusion matrix:** Summarises true positives, true negatives, false positives, and false negatives.
-
-The task description sets ROC-AUC above 80% as a target. This is an intended benchmark, not a guaranteed result. Report the actual score obtained.
 
 ## Visualisations and analysis
 
@@ -80,46 +76,3 @@ Include, where applicable:
 - XGBoost (`xgboost`)
 - imbalanced-learn (`imblearn`) if using SMOTE
 - Jupyter Notebook
-
-Install the main packages if needed:
-
-```bash
-pip install pandas numpy matplotlib seaborn scikit-learn xgboost imbalanced-learn
-```
-
-## Running the notebook
-
-1. Open the Task 3 notebook in Jupyter Notebook or JupyterLab.
-2. Put the Telco Customer Churn dataset in the path expected by the notebook, or update the dataset-loading cell.
-3. Install the required libraries in the same Python environment used by the notebook.
-4. Restart the kernel after installing packages.
-5. Run the notebook cells in order.
-
-### Anaconda environment tip
-
-If Jupyter reports `ModuleNotFoundError: No module named 'xgboost'`, install XGBoost into the active environment. In Anaconda Prompt, activate the environment used by Jupyter and run:
-
-```bash
-conda install -c conda-forge xgboost
-```
-
-Alternatively:
-
-```bash
-pip install xgboost
-```
-
-Then restart the Jupyter kernel and confirm that the notebook is using that same environment.
-
-## Expected deliverable
-
-A Jupyter Notebook showing the churn-prediction workflow, ROC curve, confusion matrix, classification metrics, and a feature-importance bar chart.
-
-## Important implementation notes
-
-- Split the data before applying SMOTE.
-- Apply SMOTE only to training data; never resample validation or test data.
-- Use stratified splitting and appropriate cross-validation.
-- Avoid data leakage by keeping preprocessing and resampling inside the training pipeline.
-- Do not rely on accuracy alone when evaluating an imbalanced classification problem.
-- Explain the practical meaning of false positives and false negatives for customer-retention decisions.
