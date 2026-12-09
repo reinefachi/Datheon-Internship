@@ -1,0 +1,46 @@
+Feature,Importance
+categorical__Contract_Month-to-month,0.36391124
+categorical__InternetService_Fiber optic,0.07700418
+categorical__OnlineSecurity_No,0.060503524
+categorical__TechSupport_No,0.05011148
+categorical__OnlineSecurity_No internet service,0.035519976
+categorical__Contract_Two year,0.034360465
+categorical__InternetService_DSL,0.025967728
+categorical__InternetService_No,0.022602621
+categorical__PaymentMethod_Electronic check,0.022228234
+categorical__StreamingMovies_Yes,0.02080309
+numerical__tenure,0.016051631
+categorical__Contract_One year,0.015984565
+categorical__PaperlessBilling_Yes,0.015257371
+categorical__StreamingTV_Yes,0.014836638
+categorical__PhoneService_Yes,0.014295019
+categorical__PhoneService_No,0.012509506
+categorical__OnlineBackup_No,0.012066864
+categorical__StreamingMovies_No,0.0118356
+categorical__PaperlessBilling_No,0.011457417
+categorical__MultipleLines_Yes,0.010927986
+categorical__StreamingTV_No,0.010878071
+numerical__MonthlyCharges,0.010233432
+numerical__TotalCharges,0.010197021
+categorical__MultipleLines_No,0.010183868
+categorical__PaymentMethod_Bank transfer (automatic),0.008270905
+categorical__gender_Female,0.008232521
+categorical__DeviceProtection_Yes,0.007743249
+categorical__TechSupport_Yes,0.0076717283
+numerical__SeniorCitizen,0.0075316797
+categorical__gender_Male,0.0073445193
+categorical__Dependents_No,0.007144225
+categorical__PaymentMethod_Mailed check,0.007101705
+categorical__PaymentMethod_Credit card (automatic),0.006833419
+categorical__OnlineSecurity_Yes,0.0064720307
+categorical__OnlineBackup_Yes,0.006432207
+categorical__Partner_No,0.006396149
+categorical__DeviceProtection_No,0.00620759
+categorical__Partner_Yes,0.0059173726
+categorical__Dependents_Yes,0.005865008
+categorical__MultipleLines_No phone service,0.0051082005
+categorical__StreamingTV_No internet service,0.0
+categorical__TechSupport_No internet service,0.0
+categorical__StreamingMovies_No internet service,0.0
+categorical__DeviceProtection_No internet service,0.0
+categorical__OnlineBackup_No internet service,0.0
