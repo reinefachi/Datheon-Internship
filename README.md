@@ -1,4 +1,4 @@
-# DATH EON Data Science Tasks
+# DATHEON Machine Learning Tasks
 
 A collection of machine-learning and natural-language-processing projects completed as part of the DATH EON tasks. The collection covers supervised regression, imbalanced binary classification, and text sentiment classification.
 
